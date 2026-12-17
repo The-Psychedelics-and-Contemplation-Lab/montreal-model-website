@@ -18,6 +18,7 @@ m.site.viewTransitions = true;
 ---
 <Layout site={m.site} page={m.page} nav={m.nav} lang={lang}>
   <LangSwitch slot="header-aside" current={lang} links={m.switchLinks} />
+  <a slot="header-lockup" class="header-chum no-icon" href="https://www.chumontreal.qc.ca/" target="_blank" rel="noopener noreferrer" aria-label={fr ? 'Centre hospitalier de l’Université de Montréal (CHUM) (ouvre un nouvel onglet)' : 'Centre hospitalier de l’Université de Montréal (CHUM) (opens in a new tab)'}><img src={u('/images/logo-chum-mark.png')} alt="Centre hospitalier de l’Université de Montréal (CHUM)" width="140" height="121" decoding="async" /></a>
   <slot />
   <!-- Footer: the partner logos follow McGill and the JGH–LDI on the same (lowest) row -->
   <Fragment slot="footer-logos">
