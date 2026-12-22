@@ -19,8 +19,7 @@ const [montrealIntro, montrealRest] = splitFirstParagraph(montreal);
 const brisbanePhoto = fr
   ? { src: u('/images/brisbane-workshop-2026.webp'), alt: 'Six participants de l’atelier de Brisbane, dont le Dr Nicolas Garel, posant côte à côte devant un mur clair.', caption: 'L’atelier Aurora Healthcare, Brisbane, mai 2026.' }
   : { src: u('/images/brisbane-workshop-2026.webp'), alt: 'Six participants of the Brisbane workshop, including Dr. Nicolas Garel, standing side by side in front of a light wall.', caption: 'The Aurora Healthcare workshop, Brisbane, May 2026.' };
-// Served from the lab-media repository on GitHub Pages (to move to media.psychedelicsandcontemplationlab.com once that subdomain exists).
-const moduleUrl = 'https://the-psychedelics-and-contemplation-lab.github.io/lab-media/montreal-model/module-1/';
+// Module 1 (lab-media) is unlisted: shared by direct link only, never linked from this site.
 const photos = fr
   ? [
       { src: u('/images/workshop-2025-auditorium.jpg'), alt: 'Un amphithéâtre rempli de participants à l’atelier, tournés vers une diapositive projetée sur le Modèle de Montréal.', caption: 'L’atelier inaugural, les 29 et 30 mai 2025.' },
@@ -68,14 +67,6 @@ const photos = fr
           text={fr ? 'Onze diapositives interactives sur la kétamine et le glutamate : doses subanesthésiques et anesthésiques comparées. En anglais.' : 'Eleven interactive slides on ketamine and glutamate: subanesthetic and anesthetic doses compared.'}
           src={u('/images/module-ketamine-mechanism.webp')}
           alt={fr ? 'Première diapositive du module : « Ketamine and Glutamate: One Blocker, Different Effects at Different Doses », avec un schéma des doses analgésique, subanesthésique et anesthésique.' : 'First slide of the module, “Ketamine and Glutamate: One Blocker, Different Effects at Different Doses”, with a diagram of analgesic, subanesthetic and anesthetic dose ranges.'}
-          ratio="wide" class="media-card--hover" />
-        <MediaCard
-          href={moduleUrl} external
-          eyebrow={fr ? 'Module 1' : 'Module 1'}
-          title={fr ? 'Le Modèle de Montréal – Module 1' : 'The Montreal Model – Module 1'}
-          text={fr ? 'Module de formation interactif présentant le Modèle de Montréal de thérapie par kétamine : démonstration, tutoriel, pratique et test.' : 'Interactive training module introducing the Montreal Model of ketamine therapy: demonstration, tutorial, practice and test.'}
-          src={u('/images/module-1-preview.webp')}
-          alt={fr ? 'Page d’accueil du module : menu bleu « Demonstration, Tutorial, Practice, Test » et titre « MM Module 1 ».' : 'Landing page of the module: a blue menu — Demonstration, Tutorial, Practice, Test — and the title “MM Module 1”.'}
           ratio="wide" class="media-card--hover" />
       </div>
     </Section>
